@@ -4,4 +4,15 @@
  * Name: tms-services
  * Type: Local Folder
  * Path: /data/sites/gisclient-3/config/gdal_tms/
-2. 
+2. Create a new layergroup:
+ * Name: gmap-street
+ * Service type: Google
+ * Layers: roadmap
+3. Create a new layer:
+ * Name: gmap-street-wms
+ * Type: raster
+ * Catalog: tms-services
+ * Table: gmap-street-wms.xml
+ * SRID: 3857
+
+## 
