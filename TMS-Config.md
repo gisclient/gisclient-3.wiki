@@ -47,3 +47,20 @@
  * Catalog: tms-services
  * Table: gmap-terrain-wms.xml
  * SRID: 3857
+
+## Configure OpenStreetMap TMS layer:
+
+1. Create a new catalog:
+ * Name: tms-services
+ * Type: Local Folder
+ * Path: /data/sites/gisclient-3/config/gdal_tms/
+2. Create a new layergroup:
+ * Name: osm
+ * Service type: Google
+ * Layers: osm
+3. Create a new layer:
+ * Name: osm-wms
+ * Type: raster
+ * Catalog: tms-services
+ * Table: osm-wms.xml
+ * SRID: 3857
