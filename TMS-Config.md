@@ -29,5 +29,21 @@
  * Name: gmap-sat-wms
  * Type: raster
  * Catalog: tms-services
- * Table: gmap-sat-wms.xml.xml
+ * Table: gmap-sat-wms.xml
+ * SRID: 3857
+
+### Google Maps Terrain
+1. Create a new catalog:
+ * Name: tms-services
+ * Type: Local Folder
+ * Path: /data/sites/gisclient-3/config/gdal_tms/
+2. Create a new layergroup:
+ * Name: gmap-terrain
+ * Service type: Google
+ * Layers: terrain
+3. Create a new layer:
+ * Name: gmap-terrain-wms
+ * Type: raster
+ * Catalog: tms-services
+ * Table: gmap-terrain-wms.xml
  * SRID: 3857
