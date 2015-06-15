@@ -56,7 +56,7 @@
  * Path: /data/sites/gisclient-3/config/gdal_tms/
 2. Create a new layergroup:
  * Name: osm
- * Service type: Google
+ * Service type: OSM
  * Layers: osm
 3. Create a new layer:
  * Name: osm-wms
